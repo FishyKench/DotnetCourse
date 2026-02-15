@@ -1,0 +1,1 @@
+it detected that i used to allow empty names, and also invalid emails or empty and also the roles. and the error messages were just generic so they would be confusing on what actually went wrong. it helped and suggested how to fix these issues.
