@@ -1,0 +1,1 @@
+Copilot assisted by auto complete which helps writing code faster and it also helps when u misspell or do something wrong it assisted on fixing them for me faster than doing it manually. also it mentioned that i need to install the swagger package which i forgot that i need to do that since its a new project.
