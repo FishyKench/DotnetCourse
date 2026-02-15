@@ -1,0 +1,1 @@
+it helped me the most this time. it guided me through the middleware which is the most confusing part in the whole course. it actually gave me some irl examples and coding examples that for some reason made me get the whole concept better. i feel like i understood it with the examples he gave. it also helped me develop the middlewares and how to put them in program.cs
